@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.epicbagel.passbar",
+  "name": "Passbar",
+  "version": "1.0.0",
+  "author": "Jon Bolt",
+  "license": "MIT",
+  "description": "Search the pass store and copy a password straight to the clipboard",
+  "kinds": [
+    "overlay",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Passbar.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Passwords",
+    "description": "Opens the password search overlay",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
